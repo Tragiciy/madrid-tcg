@@ -2514,6 +2514,7 @@
       "added_at": "2026-11-16",
       "aliases": {
         "names": [
+          "JUPITER JUEGOS ALCORCÓN",
           "JÚPITER ALCORCÓN",
           "JÚPITER JUEGOS ALCORCÓN"
         ],
@@ -2521,6 +2522,7 @@
           "melee:9748",
           "playriftbound:019fb060-8b3a-7a5e-b76a-69f43bb99127",
           "pokemon:34a99213-a075-42ab-bdf8-d6e35d4a4495",
+          "pokemon:6d7242ec-7219-47d6-befa-67cd7bb67742",
           "pokemon:fb31d63f-b567-4a83-96d5-c24c02acb368",
           "ravensburger:2708"
         ]
@@ -2926,6 +2928,7 @@
           "bandai:10622",
           "melee:13277",
           "playriftbound:01a04d5d-6fae-722a-ab86-08850102f847",
+          "pokemon:3a94c013-50c5-4081-b3fa-c9c8c1cd5b6d",
           "ravensburger:3371",
           "wizards:17437"
         ]
@@ -3151,7 +3154,8 @@
       "aliases": {
         "names": [],
         "external": [
-          "bandai:23755"
+          "bandai:23755",
+          "wizards:22020"
         ]
       }
     },
@@ -3452,6 +3456,7 @@
       "added_at": "2026-11-15",
       "aliases": {
         "names": [
+          "TOP DECK",
           "TOPDECK"
         ],
         "external": [
@@ -3459,6 +3464,7 @@
           "melee:13797",
           "playriftbound:01a01bfa-d4a1-7447-a6f7-9d83089a0bf8",
           "pokemon:8452739a-90fe-4527-a99f-8019e2f95775",
+          "pokemon:ee488721-777f-4efd-a0b1-1947505abb25",
           "wizards:17593"
         ]
       }
@@ -3803,6 +3809,24 @@
         "names": [],
         "external": [
           "pokemon:ad646a9c-4326-4c57-8f07-ffefbb1457ab"
+        ]
+      }
+    },
+    {
+      "id": "cardcrack-malaga-el-tumulo",
+      "name": "CARDCRACK MALAGA - EL TUMULO",
+      "city": "malaga",
+      "address": "C. Eduardo de Palacios, 14, Carretera de Cádiz, 29004 Málaga, Spain",
+      "lat": 36.694980099999995,
+      "lng": -4.446775,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-11-29",
+      "aliases": {
+        "names": [],
+        "external": [
+          "playriftbound:01a00507-a747-770e-a271-7c19d6d3549a"
         ]
       }
     },
