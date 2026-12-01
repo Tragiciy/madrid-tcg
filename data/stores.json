@@ -635,6 +635,7 @@
         "external": [
           "bandai:1609",
           "playriftbound:01a11b68-9d00-7ac1-8159-2e85e3af7526",
+          "pokemon:93ae761c-3cef-43ce-ab13-ffaa60fcd516",
           "pokemon:eae45297-458d-4c70-886c-e6f8b565c900",
           "wizards:10918"
         ]
@@ -1058,6 +1059,24 @@
       }
     },
     {
+      "id": "mathom-store-malda",
+      "name": "Mathom Store Maldà",
+      "city": "barcelona",
+      "address": "c/ Pi, 1, Galerías Maldá , Barcelona, Barcelona, 08002, Spain",
+      "lat": 41.38295797040205,
+      "lng": 2.1743651904172574,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-01",
+      "aliases": {
+        "names": [],
+        "external": [
+          "wizards:22282"
+        ]
+      }
+    },
+    {
       "id": "mathom-store-s-l",
       "name": "Mathom Store S.L.",
       "city": "barcelona",
@@ -1115,11 +1134,13 @@
       "added_at": "2026-11-17",
       "aliases": {
         "names": [
+          "NeoLab TCG",
           "Neolab TCG"
         ],
         "external": [
           "bandai:21758",
-          "playriftbound:01a15680-ffd5-7c2a-9d1b-80aad4c102e8"
+          "playriftbound:01a15680-ffd5-7c2a-9d1b-80aad4c102e8",
+          "wizards:24196"
         ]
       }
     },
@@ -1916,6 +1937,24 @@
           "melee:9634",
           "playriftbound:01a00770-d0eb-7163-b982-46b1985bb079",
           "ravensburger:243"
+        ]
+      }
+    },
+    {
+      "id": "asdecromos",
+      "name": "ASDECROMOS",
+      "city": "madrid",
+      "address": "TR.ª DE LA IGLESIA, 3, LOC ASDECROMOS, 28860 PARACUELLOS DE JARAMA, MADRID, SPAIN",
+      "lat": 40.505316,
+      "lng": -3.531249,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-01",
+      "aliases": {
+        "names": [],
+        "external": [
+          "pokemon:2209bf55-b884-4300-907a-15825cd3c6df"
         ]
       }
     },
@@ -3395,12 +3434,15 @@
       "origin": "curated",
       "added_at": "2026-11-15",
       "aliases": {
-        "names": [],
+        "names": [
+          "THREE STONES GAMES"
+        ],
         "external": [
           "bandai:23573",
           "gem:three-stones-games",
           "melee:16204",
           "playriftbound:01a04aca-40ce-7edd-b344-7a45238644cb",
+          "pokemon:03e81d40-d95b-4ae6-8adf-0acfbeb903f3",
           "ravensburger:24012",
           "wizards:22370"
         ]
@@ -4546,6 +4588,24 @@
           "bandai:12317",
           "playriftbound:01a02038-2391-72d8-b01c-32bee7427714",
           "wizards:18005"
+        ]
+      }
+    },
+    {
+      "id": "redhawkgames",
+      "name": "RedHawkGames",
+      "city": "sevilla",
+      "address": "Avenida España 78, Local 2, 41704, Dos Hermanas",
+      "lat": 37.292097176932,
+      "lng": -5.9211461092274,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-01",
+      "aliases": {
+        "names": [],
+        "external": [
+          "bandai:31595"
         ]
       }
     },
