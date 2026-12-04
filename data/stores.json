@@ -609,10 +609,13 @@
       "origin": "auto",
       "added_at": "2026-11-17",
       "aliases": {
-        "names": [],
+        "names": [
+          "Infiniti World"
+        ],
         "external": [
           "pokemon:1ad3b8f6-fcef-4aee-88cf-398d189949e3",
-          "pokemon:29760bb0-6167-4dad-9e96-d1301c3fd854"
+          "pokemon:29760bb0-6167-4dad-9e96-d1301c3fd854",
+          "wizards:8208"
         ]
       }
     },
@@ -1111,6 +1114,7 @@
       "aliases": {
         "names": [
           "MONSTER CARDS",
+          "Mako Cards",
           "Monstercards"
         ],
         "external": [
@@ -1139,6 +1143,7 @@
         ],
         "external": [
           "bandai:21758",
+          "gem:neolab-tcg",
           "playriftbound:01a15680-ffd5-7c2a-9d1b-80aad4c102e8",
           "wizards:24196"
         ]
@@ -4592,6 +4597,24 @@
       }
     },
     {
+      "id": "masmagic-cardboard-city",
+      "name": "MasMagic “Cardboard City”",
+      "city": "sevilla",
+      "address": "C\\ Nelson Mandela (Local frente al Nº50), Dos Hermanas, SE, 41702, Spain",
+      "lat": 37.28672,
+      "lng": -5.90697,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-04",
+      "aliases": {
+        "names": [],
+        "external": [
+          "wizards:8438"
+        ]
+      }
+    },
+    {
       "id": "midgar",
       "name": "Midgar",
       "city": "sevilla",
@@ -4959,10 +4982,13 @@
       "origin": "auto",
       "added_at": "2026-11-17",
       "aliases": {
-        "names": [],
+        "names": [
+          "GLITCHBAR"
+        ],
         "external": [
           "bandai:920",
-          "pokemon:3bda8af5-0648-4bdf-b3f5-392b0157f4dc"
+          "pokemon:3bda8af5-0648-4bdf-b3f5-392b0157f4dc",
+          "pokemon:d9ca3f74-4901-4446-803f-34b4a7523e25"
         ]
       }
     },
