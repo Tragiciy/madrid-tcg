@@ -380,6 +380,7 @@
         "external": [
           "bandai:6151",
           "playriftbound:01a03f43-fee5-7ac7-92db-37bb5cdc3bc3",
+          "pokemon:4f785d5f-1e67-4c18-b436-c06e8912029e",
           "pokemon:fb9f0ec8-35ba-4bdd-91be-6696982f435c",
           "ravensburger:1485",
           "wizards:16153"
@@ -3068,6 +3069,24 @@
       }
     },
     {
+      "id": "otaku-center",
+      "name": "Otaku Center",
+      "city": "madrid",
+      "address": "San Bernardo 20 local, 28004, madrid",
+      "lat": 40.422639788303,
+      "lng": -3.7075826084201,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-05",
+      "aliases": {
+        "names": [],
+        "external": [
+          "bandai:24148"
+        ]
+      }
+    },
+    {
       "id": "oz-juegos",
       "name": "OZ JUEGOS",
       "city": "madrid",
@@ -3238,12 +3257,14 @@
       "aliases": {
         "names": [
           "SIMONV TCG",
+          "SIMONV TCG STORE",
           "SimonV Tcg Store"
         ],
         "external": [
           "bandai:23060",
           "melee:18893",
           "playriftbound:01a0e893-6118-7c0c-a851-3f06c081b16d",
+          "pokemon:dcc06c00-9779-4b70-ac78-c15c805eea98",
           "ravensburger:54031",
           "wizards:22007"
         ]
@@ -4148,6 +4169,24 @@
         "names": [],
         "external": [
           "playriftbound:019fb060-9206-7cd7-988d-286039c7ce7d"
+        ]
+      }
+    },
+    {
+      "id": "playplanet",
+      "name": "PLAYPLANET",
+      "city": "malaga",
+      "address": "Calle san lorenzo 18, 29001, MALAGA",
+      "lat": 36.7143167,
+      "lng": -4.423952,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-05",
+      "aliases": {
+        "names": [],
+        "external": [
+          "bandai:2284"
         ]
       }
     },
