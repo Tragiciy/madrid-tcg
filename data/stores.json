@@ -1116,6 +1116,7 @@
         "names": [
           "MONSTER CARDS",
           "Mako Cards",
+          "Makocards",
           "Monstercards"
         ],
         "external": [
@@ -1418,10 +1419,13 @@
       "origin": "auto",
       "added_at": "2026-11-17",
       "aliases": {
-        "names": [],
+        "names": [
+          "TCG LEGACY"
+        ],
         "external": [
           "bandai:21636",
           "playriftbound:019fb060-9846-7c15-a8ea-923c809f2743",
+          "pokemon:bdf890fe-67ec-481d-bfb6-cd5f28eae355",
           "ravensburger:42850",
           "wizards:24638"
         ]
@@ -1957,12 +1961,15 @@
       "origin": "curated",
       "added_at": "2026-11-15",
       "aliases": {
-        "names": [],
+        "names": [
+          "ARTE 9"
+        ],
         "external": [
           "bandai:12109",
           "gem:arte-9",
           "melee:9634",
           "playriftbound:01a00770-d0eb-7163-b982-46b1985bb079",
+          "pokemon:32b3dd36-918e-46a0-b776-5d2f21cdc680",
           "ravensburger:243"
         ]
       }
