@@ -484,6 +484,7 @@
         "external": [
           "bandai:19574",
           "playriftbound:019fbcd6-e4cd-7d41-ac7d-1d5f9952eda8",
+          "ravensburger:2162",
           "wizards:16627"
         ]
       }
@@ -2170,8 +2171,11 @@
       "origin": "auto",
       "added_at": "2026-11-15",
       "aliases": {
-        "names": [],
+        "names": [
+          "DRACARYS JUEGOS"
+        ],
         "external": [
+          "pokemon:da4772fe-7687-4e32-a7bc-d3cf2783441a",
           "wizards:14898"
         ]
       }
@@ -4013,6 +4017,24 @@
           "bandai:21421",
           "pokemon:bbdfdeb7-b927-43ce-b86a-c53a78705815",
           "wizards:11020"
+        ]
+      }
+    },
+    {
+      "id": "conjuro-arcano",
+      "name": "Conjuro Arcano",
+      "city": "malaga",
+      "address": "3 Calle Madre del Buen Consejo, Torremolinos, Málaga, 29620, Spain",
+      "lat": 36.62485926183,
+      "lng": -4.500528615887213,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-14",
+      "aliases": {
+        "names": [],
+        "external": [
+          "wizards:24759"
         ]
       }
     },
