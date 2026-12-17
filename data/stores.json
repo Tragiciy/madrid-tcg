@@ -9,6 +9,24 @@
   },
   "stores": [
     {
+      "id": "binks-tcg",
+      "name": "BINKS TCG",
+      "city": "barcelona",
+      "address": "150 Carretera de Barcelona, Sabadell, Barcelona, 08201, Spain",
+      "lat": 41.540672,
+      "lng": 2.105585,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-17",
+      "aliases": {
+        "names": [],
+        "external": [
+          "wizards:24761"
+        ]
+      }
+    },
+    {
       "id": "can-font-tcg",
       "name": "Can Font TCG",
       "city": "barcelona",
