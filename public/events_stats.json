@@ -1,15 +1,15 @@
 {
-  "total_events": 17891,
-  "active_events": 7076,
+  "total_events": 17964,
+  "active_events": 6961,
   "total_scrapers": 36,
-  "successful_scrapers": 36,
-  "failed_scrapers_count": 0,
+  "successful_scrapers": 35,
+  "failed_scrapers_count": 1,
   "by_store": {
     "Arte 9": {
       "total": 1403,
-      "active": 294,
-      "raw_this_run": 296,
-      "previous_raw": 299,
+      "active": 291,
+      "raw_this_run": 293,
+      "previous_raw": 296,
       "dropped_this_run": 3,
       "drop_reasons": {
         "missing_fields": 0,
@@ -17,14 +17,14 @@
         "off_topic": 3
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Ítaca": {
       "total": 808,
-      "active": 143,
-      "raw_this_run": 127,
-      "previous_raw": 130,
+      "active": 141,
+      "raw_this_run": 124,
+      "previous_raw": 127,
       "dropped_this_run": 3,
       "drop_reasons": {
         "missing_fields": 0,
@@ -32,27 +32,27 @@
         "off_topic": 3
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Micelion Games": {
-      "total": 802,
-      "active": 95,
-      "raw_this_run": 41,
-      "previous_raw": 42,
-      "dropped_this_run": 0,
+      "total": 804,
+      "active": 94,
+      "raw_this_run": 42,
+      "previous_raw": 41,
+      "dropped_this_run": 2,
       "drop_reasons": {
         "missing_fields": 0,
         "bad_datetime": 0,
-        "off_topic": 0
+        "off_topic": 2
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "TopDeck": {
       "total": 586,
-      "active": 207,
+      "active": 205,
       "raw_this_run": 195,
       "previous_raw": 195,
       "dropped_this_run": 0,
@@ -62,14 +62,14 @@
         "off_topic": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Metropolis Center": {
       "total": 569,
-      "active": 102,
-      "raw_this_run": 34,
-      "previous_raw": 36,
+      "active": 99,
+      "raw_this_run": 32,
+      "previous_raw": 34,
       "dropped_this_run": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -77,13 +77,13 @@
         "off_topic": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Three Stones Games": {
-      "total": 467,
-      "active": 174,
-      "raw_this_run": 155,
+      "total": 466,
+      "active": 171,
+      "raw_this_run": 152,
       "previous_raw": 155,
       "dropped_this_run": 0,
       "drop_reasons": {
@@ -92,12 +92,12 @@
         "off_topic": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Planeswalkers Valencia": {
-      "total": 415,
-      "active": 272,
+      "total": 417,
+      "active": 269,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -106,29 +106,29 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Júpiter Central": {
-      "total": 382,
-      "active": 138,
-      "raw_this_run": 161,
-      "previous_raw": 164,
-      "dropped_this_run": 29,
+      "total": 383,
+      "active": 139,
+      "raw_this_run": 160,
+      "previous_raw": 161,
+      "dropped_this_run": 28,
       "drop_reasons": {
         "missing_fields": 0,
         "bad_datetime": 0,
-        "off_topic": 29
+        "off_topic": 28
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Gladius Games": {
-      "total": 283,
+      "total": 284,
       "active": 46,
       "raw_this_run": 15,
-      "previous_raw": 14,
+      "previous_raw": 15,
       "dropped_this_run": 4,
       "drop_reasons": {
         "missing_fields": 0,
@@ -136,14 +136,14 @@
         "off_topic": 4
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El Encuentro": {
       "total": 276,
-      "active": 135,
-      "raw_this_run": 45,
-      "previous_raw": 44,
+      "active": 130,
+      "raw_this_run": 41,
+      "previous_raw": 45,
       "dropped_this_run": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -151,27 +151,27 @@
         "off_topic": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La Guarida Juegos": {
       "total": 262,
       "active": 121,
-      "raw_this_run": 156,
-      "previous_raw": 158,
-      "dropped_this_run": 39,
+      "raw_this_run": 0,
+      "previous_raw": 156,
+      "dropped_this_run": 0,
       "drop_reasons": {
         "missing_fields": 0,
         "bad_datetime": 0,
-        "off_topic": 39
+        "off_topic": 0
       },
-      "scraper_failed": false,
+      "scraper_failed": true,
       "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
+      "anomaly": "sharp_drop"
     },
     "Jupiter Juegos Valencia": {
-      "total": 231,
-      "active": 139,
+      "total": 233,
+      "active": 137,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -180,12 +180,26 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "El Turno Extra": {
+      "total": 213,
+      "active": 132,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "The Big Bang Games": {
-      "total": 207,
-      "active": 54,
+      "total": 208,
+      "active": 53,
       "raw_this_run": 50,
       "previous_raw": 50,
       "dropped_this_run": 2,
@@ -195,26 +209,12 @@
         "off_topic": 2
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "El Turno Extra": {
-      "total": 206,
-      "active": 128,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "inGenio BCN Games": {
-      "total": 199,
-      "active": 86,
+      "total": 200,
+      "active": 85,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -223,12 +223,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Draconomicó": {
       "total": 183,
-      "active": 82,
+      "active": 79,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -237,12 +237,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Universe TCG": {
       "total": 176,
-      "active": 88,
+      "active": 83,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -251,11 +251,11 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Ludoteca Maldita": {
-      "total": 170,
+      "total": 171,
       "active": 78,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -265,13 +265,13 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Wargen Wargames": {
       "total": 166,
-      "active": 82,
-      "raw_this_run": 58,
+      "active": 79,
+      "raw_this_run": 56,
       "previous_raw": 58,
       "dropped_this_run": 0,
       "drop_reasons": {
@@ -280,12 +280,12 @@
         "off_topic": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El Cartón Peleón": {
       "total": 164,
-      "active": 76,
+      "active": 74,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -294,12 +294,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Padis": {
       "total": 163,
-      "active": 76,
+      "active": 75,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -312,9 +312,9 @@
       "last_seen_at": "2026-11-14T14:15:31.868380+01:00",
       "anomaly": "stale"
     },
-    "Torredragón": {
-      "total": 156,
-      "active": 70,
+    "Empire Games": {
+      "total": 158,
+      "active": 83,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -323,26 +323,25 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
-    "Panda Games": {
-      "total": 154,
-      "active": 56,
-      "raw_this_run": 25,
-      "previous_raw": 26,
+    "Torredragón": {
+      "total": 156,
+      "active": 67,
+      "raw_this_run": 0,
+      "previous_raw": 0,
       "dropped_this_run": 0,
       "drop_reasons": {
         "missing_fields": 0,
-        "bad_datetime": 0,
-        "off_topic": 0
+        "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Mundicomics": {
-      "total": 154,
+      "total": 155,
       "active": 38,
       "raw_this_run": 13,
       "previous_raw": 13,
@@ -353,28 +352,14 @@
         "off_topic": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
-    "Empire Games": {
+    "Panda Games": {
       "total": 154,
-      "active": 82,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Nikochan Arena": {
-      "total": 151,
-      "active": 67,
-      "raw_this_run": 29,
-      "previous_raw": 26,
+      "active": 55,
+      "raw_this_run": 25,
+      "previous_raw": 25,
       "dropped_this_run": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -382,12 +367,27 @@
         "off_topic": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Nikochan Arena": {
+      "total": 151,
+      "active": 66,
+      "raw_this_run": 29,
+      "previous_raw": 29,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0,
+        "off_topic": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El Nucli": {
-      "total": 148,
-      "active": 99,
+      "total": 149,
+      "active": 87,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -396,12 +396,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Júpiter Sevilla": {
-      "total": 146,
-      "active": 99,
+      "total": 149,
+      "active": 101,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -410,12 +410,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Kingdom Wargames Valencia": {
-      "total": 146,
-      "active": 85,
+      "total": 147,
+      "active": 83,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -424,11 +424,11 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "MULLIGAN": {
-      "total": 143,
+      "total": 145,
       "active": 77,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -438,12 +438,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "MADAKIBA": {
       "total": 142,
-      "active": 52,
+      "active": 50,
       "raw_this_run": 13,
       "previous_raw": 13,
       "dropped_this_run": 0,
@@ -453,7 +453,36 @@
         "off_topic": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "OZ JUEGOS": {
+      "total": 134,
+      "active": 72,
+      "raw_this_run": 1,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0,
+        "off_topic": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Júpiter Madrid Norte": {
+      "total": 133,
+      "active": 71,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Next Dice": {
@@ -467,41 +496,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "OZ JUEGOS": {
-      "total": 131,
-      "active": 71,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0,
-        "off_topic": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-11-14T14:15:31.868380+01:00",
-      "anomaly": "stale"
-    },
-    "Júpiter Madrid Norte": {
-      "total": 131,
-      "active": 69,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Tempest Store": {
       "total": 130,
-      "active": 93,
+      "active": 91,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -510,14 +510,28 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Garhis": {
+      "total": 125,
+      "active": 68,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Origen Juegos": {
       "total": 124,
-      "active": 58,
-      "raw_this_run": 42,
-      "previous_raw": 43,
+      "active": 57,
+      "raw_this_run": 41,
+      "previous_raw": 42,
       "dropped_this_run": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -525,26 +539,12 @@
         "off_topic": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Garhis": {
-      "total": 124,
-      "active": 69,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Monte Ronin": {
       "total": 122,
-      "active": 66,
+      "active": 63,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -553,12 +553,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Kizuna Hub": {
       "total": 122,
-      "active": 77,
+      "active": 76,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -567,12 +567,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Kingdom Wargames": {
-      "total": 116,
-      "active": 46,
+      "total": 117,
+      "active": 47,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -581,12 +581,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Geeklogia": {
       "total": 114,
-      "active": 38,
+      "active": 37,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -595,11 +595,11 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Distrito Zero - Bilbao": {
-      "total": 112,
+      "total": 113,
       "active": 53,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -609,25 +609,11 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Magic Barcelona": {
-      "total": 106,
-      "active": 58,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Libertalia Juegos": {
-      "total": 105,
+      "total": 106,
       "active": 57,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -637,12 +623,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
-    "La Base Rebelde": {
-      "total": 105,
-      "active": 40,
+    "Magic Barcelona": {
+      "total": 106,
+      "active": 55,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -651,7 +637,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "La Base Rebelde": {
+      "total": 105,
+      "active": 38,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Magic Industria 61": {
@@ -665,12 +665,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Atheneas Hobby": {
       "total": 102,
-      "active": 32,
+      "active": 31,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -679,12 +679,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Metamorfo": {
-      "total": 96,
-      "active": 32,
+      "total": 97,
+      "active": 30,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -693,12 +693,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "DeckTCG": {
-      "total": 95,
-      "active": 55,
+      "total": 96,
+      "active": 54,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -707,12 +707,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Joc & Rol": {
       "total": 93,
-      "active": 46,
+      "active": 44,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -721,12 +721,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La Cueva Roja": {
-      "total": 89,
-      "active": 49,
+      "total": 90,
+      "active": 50,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -735,24 +735,10 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "HeroFreaks": {
-      "total": 84,
-      "active": 41,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "ZENTRAL GAMES": {
       "total": 84,
       "active": 40,
       "raw_this_run": 0,
@@ -763,12 +749,26 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "ZENTRAL GAMES": {
+      "total": 84,
+      "active": 39,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "NeoLab TCG S.L.": {
       "total": 84,
-      "active": 42,
+      "active": 39,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -777,12 +777,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La Plaza Bilbao": {
       "total": 82,
-      "active": 24,
+      "active": 23,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -791,7 +791,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Generacion X - Elfo": {
@@ -806,12 +806,12 @@
         "off_topic": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "TPK Hobby & Games, SL": {
       "total": 77,
-      "active": 36,
+      "active": 34,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -820,7 +820,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Legadoxtudio": {
@@ -834,12 +834,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Shark Games St.Boi": {
       "total": 75,
-      "active": 42,
+      "active": 39,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -848,7 +848,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "HoloPlaza": {
+      "total": 74,
+      "active": 35,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "HomoLudicus Valencia": {
@@ -862,26 +876,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "HoloPlaza": {
-      "total": 73,
-      "active": 34,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Equilux Juegos": {
       "total": 73,
-      "active": 41,
+      "active": 40,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -890,7 +890,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Medusa Cómics": {
+      "total": 71,
+      "active": 36,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Shark Games": {
@@ -904,7 +918,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Portal Juegos": {
@@ -918,39 +932,11 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "La Competència": {
-      "total": 70,
-      "active": 39,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Medusa Cómics": {
-      "total": 70,
-      "active": 36,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Friki Galaxy": {
-      "total": 70,
+      "total": 71,
       "active": 28,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -960,12 +946,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
-    "Snafu Store": {
-      "total": 69,
-      "active": 27,
+    "La Competència": {
+      "total": 70,
+      "active": 37,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -974,25 +960,11 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Dragon Friends": {
-      "total": 69,
-      "active": 38,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "DCOMIC": {
-      "total": 69,
+      "total": 70,
       "active": 45,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -1002,7 +974,35 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Snafu Store": {
+      "total": 69,
+      "active": 26,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Dragon Friends": {
+      "total": 68,
+      "active": 38,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Distrito Zero Zentro": {
@@ -1016,7 +1016,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La Forja": {
@@ -1030,12 +1030,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Troopertoys": {
       "total": 66,
-      "active": 25,
+      "active": 23,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1044,7 +1044,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Isekai TCG Store": {
@@ -1058,7 +1058,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "HomoLudicus": {
@@ -1072,7 +1072,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Shark Games Center": {
@@ -1086,12 +1086,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Ludus Belli": {
       "total": 63,
-      "active": 22,
+      "active": 21,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1100,12 +1100,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Tini Games": {
       "total": 61,
-      "active": 29,
+      "active": 28,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1114,7 +1114,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Factory Cards": {
@@ -1128,12 +1128,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La Torre Karin Store": {
       "total": 60,
-      "active": 26,
+      "active": 25,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1142,7 +1142,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "The Golden Rabbit": {
@@ -1156,11 +1156,11 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Ninpo Store": {
-      "total": 56,
+      "total": 57,
       "active": 25,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -1170,7 +1170,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Quinto Elemento": {
+      "total": 57,
+      "active": 37,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Zial TCG Store": {
@@ -1184,25 +1198,11 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Quinto Elemento": {
-      "total": 55,
-      "active": 35,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Rebellion": {
-      "total": 54,
+      "total": 55,
       "active": 20,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -1212,10 +1212,24 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "A dado y pluma": {
+      "total": 55,
+      "active": 24,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Ego Ludo": {
       "total": 54,
       "active": 24,
       "raw_this_run": 0,
@@ -1226,39 +1240,11 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Júpiter Juegos Alcorcón": {
-      "total": 53,
-      "active": 22,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Ego Ludo": {
-      "total": 53,
-      "active": 26,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Dark Ritual TCG": {
-      "total": 53,
+      "total": 54,
       "active": 24,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -1268,12 +1254,26 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Júpiter Juegos Alcorcón": {
+      "total": 53,
+      "active": 21,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La Tienda Scum": {
       "total": 51,
-      "active": 21,
+      "active": 20,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1282,12 +1282,40 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "La Forja de TCG": {
+      "total": 51,
+      "active": 24,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "El Cau Lúdic": {
+      "total": 50,
+      "active": 18,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "SimonV TCG": {
       "total": 50,
-      "active": 21,
+      "active": 20,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1296,12 +1324,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "TCG Legacy": {
       "total": 50,
-      "active": 17,
+      "active": 15,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1310,21 +1338,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "El Cau Lúdic": {
-      "total": 49,
-      "active": 17,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Wild Mana": {
@@ -1338,7 +1352,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Velkarion": {
@@ -1352,12 +1366,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
-    "La Forja de TCG": {
+    "Can Font TCG": {
       "total": 48,
-      "active": 21,
+      "active": 15,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1366,7 +1380,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Alcalá Cómics": {
+      "total": 47,
+      "active": 23,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Universe TCG - Barberà": {
@@ -1380,7 +1408,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Paladin Store and Events": {
@@ -1394,7 +1422,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Dracarys Juegos": {
@@ -1408,21 +1436,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Alcalá Cómics": {
-      "total": 46,
-      "active": 22,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Generación X Tirso": {
@@ -1436,7 +1450,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Keiken": {
@@ -1450,12 +1464,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Va de Jocs": {
       "total": 45,
-      "active": 20,
+      "active": 17,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1464,12 +1478,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Umbra TCG": {
       "total": 45,
-      "active": 13,
+      "active": 12,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1478,12 +1492,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Tabletop Gamers": {
       "total": 45,
-      "active": 20,
+      "active": 19,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1492,21 +1506,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Can Font TCG": {
-      "total": 45,
-      "active": 13,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "DecksDen": {
@@ -1520,7 +1520,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El NexoSF": {
@@ -1534,7 +1534,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Toreka Games": {
@@ -1548,12 +1548,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Jolasten eta Ikasten": {
       "total": 44,
-      "active": 17,
+      "active": 15,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1562,7 +1562,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Crisis Alcorcón Juegos": {
@@ -1576,12 +1576,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Midgar": {
       "total": 40,
-      "active": 16,
+      "active": 15,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1590,7 +1590,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Goblintrader Barcelona": {
@@ -1604,7 +1604,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Laugh Tale": {
@@ -1618,12 +1618,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Unchained Games": {
       "total": 40,
-      "active": 23,
+      "active": 22,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1632,7 +1632,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "DOKI DOKI DAUS": {
+      "total": 39,
+      "active": 20,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Titan Games": {
@@ -1646,26 +1660,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "DOKI DOKI DAUS": {
-      "total": 38,
-      "active": 20,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Doctor Ocio": {
       "total": 37,
-      "active": 14,
+      "active": 12,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1674,12 +1674,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "KHANBARRILETE": {
       "total": 36,
-      "active": 18,
+      "active": 17,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1688,7 +1688,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Infernal Forge": {
@@ -1702,7 +1702,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Zacatrus Pirámides": {
@@ -1716,7 +1716,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Hamelin Games": {
+      "total": 35,
+      "active": 12,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Shark Games Vault": {
@@ -1730,7 +1744,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "GAMERIA": {
@@ -1744,10 +1758,24 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
-    "Hamelin Games": {
+    "TCG Box": {
+      "total": 34,
+      "active": 12,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Lorcanos": {
       "total": 34,
       "active": 13,
       "raw_this_run": 0,
@@ -1758,7 +1786,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Impact Store": {
@@ -1772,21 +1800,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "TCG Box": {
-      "total": 33,
-      "active": 11,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La cartiña": {
@@ -1800,21 +1814,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Lorcanos": {
-      "total": 33,
-      "active": 12,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Vortex TCG & Games": {
@@ -1828,7 +1828,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Gorilla Tactics": {
@@ -1842,7 +1842,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Geekkaos": {
+      "total": 32,
+      "active": 14,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Rapture": {
@@ -1856,7 +1870,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "FRIKI BUNKER": {
@@ -1870,26 +1884,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Geekkaos": {
-      "total": 31,
-      "active": 13,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Mano del Friki": {
       "total": 31,
-      "active": 17,
+      "active": 15,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1898,12 +1898,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Genex Comics": {
       "total": 31,
-      "active": 5,
+      "active": 4,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -1912,7 +1912,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La Ciénaga Hobby Shop": {
@@ -1926,7 +1926,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Rincon del Friki": {
@@ -1940,7 +1940,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "GLITCH BAR": {
@@ -1954,14 +1954,14 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Goblintrader Madrid-Norte": {
       "total": 29,
       "active": 8,
       "raw_this_run": 9,
-      "previous_raw": 4,
+      "previous_raw": 9,
       "dropped_this_run": 1,
       "drop_reasons": {
         "missing_fields": 0,
@@ -1969,7 +1969,7 @@
         "off_topic": 1
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Villano TCG": {
@@ -1983,7 +1983,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Kamikaze Freak Shop": {
@@ -1997,7 +1997,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El Tesoro del Dragon Blanco": {
@@ -2011,11 +2011,39 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La Pequeña Victoria": {
       "total": 28,
+      "active": 10,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "CALLE": {
+      "total": 28,
+      "active": 18,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "TCG Academy Madrid": {
+      "total": 27,
       "active": 11,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -2025,24 +2053,10 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
-    "CALLE": {
-      "total": 28,
-      "active": 19,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "TCG Academy Madrid": {
+    "Torrejugones": {
       "total": 27,
       "active": 12,
       "raw_this_run": 0,
@@ -2053,21 +2067,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Torrejugones": {
-      "total": 27,
-      "active": 13,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Foil Stores": {
@@ -2081,7 +2081,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Sulaco": {
@@ -2095,7 +2095,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Zacatrus Chamberí": {
@@ -2109,12 +2109,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "ARMERIA TCG": {
       "total": 26,
-      "active": 14,
+      "active": 13,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2123,7 +2123,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Kaburi": {
@@ -2137,7 +2137,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Tsuki Center": {
@@ -2151,12 +2151,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Vicol TCG": {
       "total": 25,
-      "active": 14,
+      "active": 13,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2165,7 +2165,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "LA ORDEN DEL FRIKI": {
@@ -2179,7 +2179,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Magic Elendra": {
@@ -2193,7 +2193,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "EL RINCONCITO DE SAITAMA S.L.": {
@@ -2207,7 +2207,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Zacatrus! Valencia": {
@@ -2221,7 +2221,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Tablerum": {
@@ -2235,10 +2235,24 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Deckeadittos": {
+      "total": 24,
+      "active": 6,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "DASHU": {
       "total": 24,
       "active": 7,
       "raw_this_run": 0,
@@ -2249,21 +2263,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "DASHU": {
-      "total": 24,
-      "active": 8,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Cartoon Corp": {
@@ -2277,7 +2277,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Comic Stores Málaga Soho": {
@@ -2291,12 +2291,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Monster Cards": {
       "total": 23,
-      "active": 12,
+      "active": 10,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2305,7 +2305,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "LaboratorioTCG": {
@@ -2319,7 +2319,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "TCG & SPORTS CARDS": {
@@ -2333,7 +2333,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "FRIKIPLANET": {
@@ -2347,7 +2347,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "2d6 Store S.L.U": {
@@ -2361,7 +2361,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "EL TEMPLO": {
@@ -2375,12 +2375,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Collectorage": {
       "total": 20,
-      "active": 7,
+      "active": 6,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2389,7 +2389,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Zacatrus Sevilla": {
@@ -2403,7 +2403,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Singleton TCG": {
+      "total": 19,
+      "active": 7,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Aquijabara Store": {
@@ -2417,12 +2431,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El Paraiso Friki S.L": {
       "total": 19,
-      "active": 5,
+      "active": 4,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2431,12 +2445,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "FOIL": {
       "total": 19,
-      "active": 2,
+      "active": 1,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2445,7 +2459,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Krucis Games": {
@@ -2459,12 +2473,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "SOMOSJUEGOS": {
       "total": 19,
-      "active": 14,
+      "active": 13,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2473,12 +2487,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
-    "Singleton TCG": {
+    "Ocio Central": {
       "total": 18,
-      "active": 7,
+      "active": 6,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2487,7 +2501,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Generacion X Getafe": {
@@ -2501,7 +2515,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Trading Souls": {
@@ -2515,12 +2529,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "LALUNA PREMIA": {
       "total": 17,
-      "active": 10,
+      "active": 9,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2529,7 +2543,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Llibreria Ulises & Desconnecta Jugant": {
@@ -2543,7 +2557,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Arratek": {
@@ -2557,7 +2571,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "INFINITI WORLD": {
@@ -2571,12 +2585,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Hobby Shop Wargames": {
       "total": 16,
-      "active": 10,
+      "active": 9,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2585,7 +2599,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Karak 7 Picos": {
@@ -2599,7 +2613,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "TCG Community Gava": {
@@ -2613,12 +2627,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "TIENDAMULLIGAN": {
       "total": 15,
-      "active": 7,
+      "active": 6,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2627,7 +2641,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Kame Kame Comics": {
@@ -2641,21 +2655,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Ocio Central": {
-      "total": 14,
-      "active": 3,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Bettoy Coleccionistas": {
@@ -2669,7 +2669,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Galaxy Comics": {
@@ -2683,7 +2683,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El Viajero": {
@@ -2697,7 +2697,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "ATHENEAS": {
@@ -2711,7 +2711,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "KARONTEC GAMES": {
+      "total": 13,
+      "active": 5,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Cartorium": {
@@ -2725,7 +2739,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "CARDCRACK (29639)": {
@@ -2739,7 +2753,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "CardCrack": {
@@ -2753,39 +2767,11 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "Lizard Comics": {
-      "total": 12,
-      "active": 5,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "KARONTEC GAMES": {
-      "total": 12,
-      "active": 4,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Japan Hunters": {
-      "total": 11,
+      "total": 12,
       "active": 6,
       "raw_this_run": 0,
       "previous_raw": 0,
@@ -2795,7 +2781,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Lizard Comics": {
+      "total": 12,
+      "active": 3,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "PokeSportsCards": {
@@ -2809,7 +2809,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Tokio Cantillana": {
@@ -2823,7 +2823,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Goblintrader Madrid Sur": {
@@ -2838,12 +2838,12 @@
         "off_topic": 8
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Jugamos Una": {
       "total": 10,
-      "active": 4,
+      "active": 3,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2852,7 +2852,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Te Juego Mucho": {
@@ -2866,7 +2866,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "3da2juegos": {
@@ -2880,7 +2880,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Play Planet Coffee and Shop": {
@@ -2894,7 +2894,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "LA PISADA DEL TROLL SL": {
@@ -2908,7 +2908,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Kaburi Lab": {
@@ -2922,7 +2922,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
+      "anomaly": null
+    },
+    "Laluna": {
+      "total": 9,
+      "active": 2,
+      "raw_this_run": 0,
+      "previous_raw": 0,
+      "dropped_this_run": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0
+      },
+      "scraper_failed": false,
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Replay Boardgame Cafe": {
@@ -2951,12 +2965,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Don Mazo Sociedad Civil": {
       "total": 8,
-      "active": 3,
+      "active": 2,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2965,7 +2979,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "DISTRITO ZERO ZARAGOZA": {
@@ -2979,12 +2993,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
-    "Laluna": {
+    "TIENDA GEEKLOGIA": {
       "total": 8,
-      "active": 1,
+      "active": 2,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -2993,7 +3007,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La Jugación": {
@@ -3007,7 +3021,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Frikicards": {
@@ -3021,7 +3035,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "LA MÀQUINA DEL TEMPS": {
@@ -3035,7 +3049,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "La Guarida del Vigilante": {
@@ -3049,7 +3063,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "D20 Jocs": {
@@ -3063,7 +3077,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Geek Atmosphere MN4": {
@@ -3077,21 +3091,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
-      "anomaly": null
-    },
-    "TIENDA GEEKLOGIA": {
-      "total": 7,
-      "active": 1,
-      "raw_this_run": 0,
-      "previous_raw": 0,
-      "dropped_this_run": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0
-      },
-      "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Gigamesh": {
@@ -3105,22 +3105,22 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Goblintrader Central (Fuenlabrada)": {
       "total": 6,
       "active": 2,
-      "raw_this_run": 8,
+      "raw_this_run": 7,
       "previous_raw": 8,
-      "dropped_this_run": 6,
+      "dropped_this_run": 5,
       "drop_reasons": {
         "missing_fields": 0,
         "bad_datetime": 0,
-        "off_topic": 6
+        "off_topic": 5
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El Lirón": {
@@ -3134,7 +3134,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Zacatrus S.L Barcelona": {
@@ -3148,7 +3148,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El Taller de Anowk": {
@@ -3162,7 +3162,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El Tumulo": {
@@ -3204,7 +3204,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "CARDCRACK TORREMOLINOS": {
@@ -3218,7 +3218,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "TimeDeck": {
@@ -3232,12 +3232,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Conjuro Arcano": {
       "total": 4,
-      "active": 4,
+      "active": 3,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -3246,7 +3246,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Tempo TCG Store": {
@@ -3260,7 +3260,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Dcomic Valencia": {
@@ -3274,7 +3274,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Gremio de Dragones": {
@@ -3288,7 +3288,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "EL SEÑOR MIYAGI": {
@@ -3302,7 +3302,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Goblin Trader - Madrid Sur": {
@@ -3316,7 +3316,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "TIENDA MULLIGAN": {
@@ -3330,7 +3330,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "PINKORK": {
@@ -3344,7 +3344,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "GTS Valencia": {
@@ -3358,12 +3358,12 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Mathom Store S.L.": {
       "total": 3,
-      "active": 3,
+      "active": 2,
       "raw_this_run": 0,
       "previous_raw": 0,
       "dropped_this_run": 0,
@@ -3372,7 +3372,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "CARDCRACK MALAGA - EL TUMULO": {
@@ -3386,7 +3386,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "una cosa rara tcg": {
@@ -3414,7 +3414,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "El Dado Verde": {
@@ -3442,7 +3442,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Zero Latency Barcelona": {
@@ -3470,7 +3470,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "FREAKPOINT MALAGA SUAREZ": {
@@ -3484,7 +3484,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Master of Games": {
@@ -3512,7 +3512,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "TCGLAND": {
@@ -3652,7 +3652,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "UNIVERSE TCG - BARBERÀ DEL VALLÈS": {
@@ -3666,7 +3666,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Otaku Center": {
@@ -3680,21 +3680,21 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "BINKS TCG": {
       "total": 1,
       "active": 1,
       "raw_this_run": 0,
-      "previous_raw": null,
+      "previous_raw": 0,
       "dropped_this_run": 0,
       "drop_reasons": {
         "missing_fields": 0,
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "TCG ACADEMY": {
@@ -3708,7 +3708,7 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     },
     "Mathom Store Maldà": {
@@ -3722,23 +3722,23 @@
         "bad_datetime": 0
       },
       "scraper_failed": false,
-      "last_seen_at": "2026-12-17T12:14:50.688841+01:00",
+      "last_seen_at": "2026-12-18T11:47:38.393294+01:00",
       "anomaly": null
     }
   },
   "by_game": {
-    "Magic: The Gathering": 7073,
+    "Magic: The Gathering": 7108,
     "One Piece": 2625,
-    "Riftbound": 2280,
-    "Pokémon": 1877,
-    "Lorcana": 1312,
-    "Digimon": 579,
+    "Riftbound": 2294,
+    "Pokémon": 1886,
+    "Lorcana": 1323,
+    "Digimon": 580,
     "Gundam Card Game": 468,
-    "Dragon Ball Fusion World": 396,
-    "Cyberpunk TCG": 297,
-    "Star Wars: Unlimited": 232,
+    "Dragon Ball Fusion World": 395,
+    "Cyberpunk TCG": 299,
+    "Star Wars: Unlimited": 233,
     "Dragon Ball Super Masters": 199,
-    "Flesh and Blood": 178,
+    "Flesh and Blood": 179,
     "Unknown": 136,
     "Yu-Gi-Oh!": 107,
     "Naruto Mythos": 53,
@@ -3750,8 +3750,8 @@
   "scrapers": {
     "scrapers.arte9": {
       "store": "Arte 9",
-      "raw": 296,
-      "valid": 293,
+      "raw": 293,
+      "valid": 290,
       "dropped": 3,
       "drop_reasons": {
         "missing_fields": 0,
@@ -3759,15 +3759,15 @@
         "off_topic": 3
       },
       "error": null,
-      "duration_s": 111.3,
+      "duration_s": 58.9,
       "empty_ok": false,
-      "previous_raw": 299,
+      "previous_raw": 296,
       "anomaly": null
     },
     "scrapers.el_encuentro": {
       "store": "El Encuentro",
-      "raw": 45,
-      "valid": 45,
+      "raw": 41,
+      "valid": 41,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -3775,9 +3775,9 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 8.1,
+      "duration_s": 8.8,
       "empty_ok": false,
-      "previous_raw": 44,
+      "previous_raw": 45,
       "anomaly": null
     },
     "scrapers.generacion_x_elfo": {
@@ -3791,7 +3791,7 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 2.0,
+      "duration_s": 1.8,
       "empty_ok": false,
       "previous_raw": 23,
       "anomaly": null
@@ -3807,23 +3807,23 @@
         "off_topic": 4
       },
       "error": null,
-      "duration_s": 31.3,
+      "duration_s": 6.8,
       "empty_ok": false,
-      "previous_raw": 14,
+      "previous_raw": 15,
       "anomaly": null
     },
     "scrapers.goblintrader_fuenlabrada": {
       "store": "Goblintrader Central (Fuenlabrada)",
-      "raw": 8,
+      "raw": 7,
       "valid": 2,
-      "dropped": 6,
+      "dropped": 5,
       "drop_reasons": {
         "missing_fields": 0,
         "bad_datetime": 0,
-        "off_topic": 6
+        "off_topic": 5
       },
       "error": null,
-      "duration_s": 0.8,
+      "duration_s": 0.9,
       "empty_ok": false,
       "previous_raw": 8,
       "anomaly": null
@@ -3839,9 +3839,9 @@
         "off_topic": 1
       },
       "error": null,
-      "duration_s": 0.8,
+      "duration_s": 0.9,
       "empty_ok": false,
-      "previous_raw": 4,
+      "previous_raw": 9,
       "anomaly": null
     },
     "scrapers.goblintrader_madrid_sur": {
@@ -3855,15 +3855,15 @@
         "off_topic": 8
       },
       "error": null,
-      "duration_s": 0.6,
+      "duration_s": 0.8,
       "empty_ok": false,
       "previous_raw": 12,
       "anomaly": null
     },
     "scrapers.itaca": {
       "store": "Ítaca",
-      "raw": 127,
-      "valid": 124,
+      "raw": 124,
+      "valid": 121,
       "dropped": 3,
       "drop_reasons": {
         "missing_fields": 0,
@@ -3871,47 +3871,47 @@
         "off_topic": 3
       },
       "error": null,
-      "duration_s": 1.0,
+      "duration_s": 1.1,
       "empty_ok": false,
-      "previous_raw": 130,
+      "previous_raw": 127,
       "anomaly": null
     },
     "scrapers.jupiter_central": {
       "store": "Júpiter Central",
-      "raw": 161,
+      "raw": 160,
       "valid": 132,
-      "dropped": 29,
+      "dropped": 28,
       "drop_reasons": {
         "missing_fields": 0,
         "bad_datetime": 0,
-        "off_topic": 29
+        "off_topic": 28
       },
       "error": null,
-      "duration_s": 3.2,
+      "duration_s": 3.6,
       "empty_ok": false,
-      "previous_raw": 164,
+      "previous_raw": 161,
       "anomaly": null
     },
     "scrapers.la_guarida_juegos": {
       "store": "La Guarida Juegos",
-      "raw": 156,
-      "valid": 117,
-      "dropped": 39,
+      "raw": 0,
+      "valid": 0,
+      "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
         "bad_datetime": 0,
-        "off_topic": 39
+        "off_topic": 0
       },
-      "error": null,
-      "duration_s": 4.9,
+      "error": "RuntimeError: La Guarida Juegos: all calendar month requests failed",
+      "duration_s": 4.5,
       "empty_ok": false,
-      "previous_raw": 158,
-      "anomaly": null
+      "previous_raw": 156,
+      "anomaly": "sharp_drop"
     },
     "scrapers.locator_bandai_dbfw": {
       "store": "Bandai TCG+ Dragon Ball Fusion World",
-      "raw": 149,
-      "valid": 149,
+      "raw": 143,
+      "valid": 143,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -3919,15 +3919,15 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 12.2,
+      "duration_s": 12.3,
       "empty_ok": false,
       "previous_raw": null,
       "anomaly": null
     },
     "scrapers.locator_bandai_dbmasters": {
       "store": "Bandai TCG+ Dragon Ball Masters",
-      "raw": 50,
-      "valid": 50,
+      "raw": 48,
+      "valid": 48,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -3935,15 +3935,15 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 11.1,
+      "duration_s": 11.2,
       "empty_ok": false,
       "previous_raw": null,
       "anomaly": null
     },
     "scrapers.locator_bandai_digimon": {
       "store": "Bandai TCG+ Digimon",
-      "raw": 145,
-      "valid": 145,
+      "raw": 139,
+      "valid": 139,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -3951,15 +3951,15 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 14.3,
+      "duration_s": 14.2,
       "empty_ok": false,
       "previous_raw": null,
       "anomaly": null
     },
     "scrapers.locator_bandai_gundam": {
       "store": "Bandai TCG+ Gundam",
-      "raw": 130,
-      "valid": 130,
+      "raw": 123,
+      "valid": 123,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -3967,15 +3967,15 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 14.9,
+      "duration_s": 14.6,
       "empty_ok": false,
       "previous_raw": null,
       "anomaly": null
     },
     "scrapers.locator_bandai_onepiece": {
       "store": "Bandai TCG+ One Piece",
-      "raw": 584,
-      "valid": 584,
+      "raw": 561,
+      "valid": 561,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -3983,29 +3983,13 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 30.3,
+      "duration_s": 29.9,
       "empty_ok": false,
       "previous_raw": null,
       "anomaly": null
     },
     "scrapers.locator_gem": {
       "store": "GEM Locator",
-      "raw": 24,
-      "valid": 24,
-      "dropped": 0,
-      "drop_reasons": {
-        "missing_fields": 0,
-        "bad_datetime": 0,
-        "off_topic": 0
-      },
-      "error": null,
-      "duration_s": 10.9,
-      "empty_ok": false,
-      "previous_raw": null,
-      "anomaly": null
-    },
-    "scrapers.locator_melee": {
-      "store": "Melee Organizers",
       "raw": 21,
       "valid": 21,
       "dropped": 0,
@@ -4015,15 +3999,31 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 53.0,
+      "duration_s": 11.7,
+      "empty_ok": false,
+      "previous_raw": null,
+      "anomaly": null
+    },
+    "scrapers.locator_melee": {
+      "store": "Melee Organizers",
+      "raw": 24,
+      "valid": 24,
+      "dropped": 0,
+      "drop_reasons": {
+        "missing_fields": 0,
+        "bad_datetime": 0,
+        "off_topic": 0
+      },
+      "error": null,
+      "duration_s": 52.9,
       "empty_ok": false,
       "previous_raw": null,
       "anomaly": null
     },
     "scrapers.locator_pokemon": {
       "store": "Play! Pokémon Event Locator",
-      "raw": 846,
-      "valid": 846,
+      "raw": 827,
+      "valid": 827,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -4047,15 +4047,15 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 23.9,
+      "duration_s": 24.8,
       "empty_ok": false,
       "previous_raw": null,
       "anomaly": null
     },
     "scrapers.locator_riftbound": {
       "store": "Riftbound Event Locator",
-      "raw": 773,
-      "valid": 773,
+      "raw": 766,
+      "valid": 766,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -4063,15 +4063,15 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 13.7,
+      "duration_s": 14.2,
       "empty_ok": false,
       "previous_raw": null,
       "anomaly": null
     },
     "scrapers.locator_wizards": {
       "store": "Wizards Locator",
-      "raw": 2618,
-      "valid": 2618,
+      "raw": 2586,
+      "valid": 2586,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -4079,7 +4079,7 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 44.6,
+      "duration_s": 45.2,
       "empty_ok": false,
       "previous_raw": null,
       "anomaly": null
@@ -4095,7 +4095,7 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 1.5,
+      "duration_s": 1.9,
       "empty_ok": false,
       "previous_raw": 13,
       "anomaly": null
@@ -4111,15 +4111,15 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 0.1,
+      "duration_s": 0.2,
       "empty_ok": true,
       "previous_raw": null,
       "anomaly": null
     },
     "scrapers.metropolis_center": {
       "store": "Metropolis Center",
-      "raw": 34,
-      "valid": 34,
+      "raw": 32,
+      "valid": 32,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -4127,25 +4127,25 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 13.6,
+      "duration_s": 10.2,
       "empty_ok": false,
-      "previous_raw": 36,
+      "previous_raw": 34,
       "anomaly": null
     },
     "scrapers.micelion_games": {
       "store": "Micelion Games",
-      "raw": 41,
-      "valid": 41,
-      "dropped": 0,
+      "raw": 42,
+      "valid": 40,
+      "dropped": 2,
       "drop_reasons": {
         "missing_fields": 0,
         "bad_datetime": 0,
-        "off_topic": 0
+        "off_topic": 2
       },
       "error": null,
-      "duration_s": 7.2,
+      "duration_s": 3.7,
       "empty_ok": false,
-      "previous_raw": 42,
+      "previous_raw": 41,
       "anomaly": null
     },
     "scrapers.mundicomics": {
@@ -4159,7 +4159,7 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 1.0,
+      "duration_s": 1.1,
       "empty_ok": false,
       "previous_raw": 13,
       "anomaly": null
@@ -4175,15 +4175,15 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 1.1,
+      "duration_s": 1.2,
       "empty_ok": false,
-      "previous_raw": 26,
+      "previous_raw": 29,
       "anomaly": null
     },
     "scrapers.origen_juegos": {
       "store": "Origen Juegos",
-      "raw": 42,
-      "valid": 42,
+      "raw": 41,
+      "valid": 41,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -4193,13 +4193,13 @@
       "error": null,
       "duration_s": 1.1,
       "empty_ok": false,
-      "previous_raw": 43,
+      "previous_raw": 42,
       "anomaly": null
     },
     "scrapers.oz_juegos": {
       "store": "OZ JUEGOS",
-      "raw": 0,
-      "valid": 0,
+      "raw": 1,
+      "valid": 1,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -4207,10 +4207,10 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 1.0,
+      "duration_s": 1.1,
       "empty_ok": false,
       "previous_raw": 0,
-      "anomaly": "stale"
+      "anomaly": null
     },
     "scrapers.padis": {
       "store": "Padis",
@@ -4223,7 +4223,7 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 1.3,
+      "duration_s": 1.6,
       "empty_ok": false,
       "previous_raw": 0,
       "anomaly": "stale"
@@ -4239,9 +4239,9 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 8.8,
+      "duration_s": 9.2,
       "empty_ok": false,
-      "previous_raw": 26,
+      "previous_raw": 25,
       "anomaly": null
     },
     "scrapers.replay_boardgame_cafe": {
@@ -4255,7 +4255,7 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 1.4,
+      "duration_s": 17.5,
       "empty_ok": false,
       "previous_raw": 0,
       "anomaly": "stale"
@@ -4271,15 +4271,15 @@
         "off_topic": 2
       },
       "error": null,
-      "duration_s": 2.7,
+      "duration_s": 3.0,
       "empty_ok": false,
       "previous_raw": 50,
       "anomaly": null
     },
     "scrapers.three_stones_games": {
       "store": "Three Stones Games",
-      "raw": 155,
-      "valid": 155,
+      "raw": 152,
+      "valid": 152,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -4287,7 +4287,7 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 0.6,
+      "duration_s": 0.8,
       "empty_ok": false,
       "previous_raw": 155,
       "anomaly": null
@@ -4303,15 +4303,15 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 20.8,
+      "duration_s": 21.0,
       "empty_ok": false,
       "previous_raw": 195,
       "anomaly": null
     },
     "scrapers.wargen_wargames": {
       "store": "Wargen Wargames",
-      "raw": 58,
-      "valid": 58,
+      "raw": 56,
+      "valid": 56,
       "dropped": 0,
       "drop_reasons": {
         "missing_fields": 0,
@@ -4319,12 +4319,14 @@
         "off_topic": 0
       },
       "error": null,
-      "duration_s": 1.4,
+      "duration_s": 1.2,
       "empty_ok": false,
       "previous_raw": 58,
       "anomaly": null
     }
   },
-  "failed_scrapers": [],
-  "generated_at": "2026-12-17T12:14:50.688841+01:00"
+  "failed_scrapers": [
+    "scrapers.la_guarida_juegos"
+  ],
+  "generated_at": "2026-12-18T11:47:38.393294+01:00"
 }
