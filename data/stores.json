@@ -38,8 +38,11 @@
       "origin": "auto",
       "added_at": "2026-11-17",
       "aliases": {
-        "names": [],
+        "names": [
+          "CAN FONT TCG"
+        ],
         "external": [
+          "pokemon:39b4ea82-fd7e-4110-a612-741461062bbd",
           "wizards:24296"
         ]
       }
@@ -58,6 +61,7 @@
       "aliases": {
         "names": [],
         "external": [
+          "bandai:32008",
           "wizards:24211"
         ]
       }
@@ -784,6 +788,24 @@
       }
     },
     {
+      "id": "kame-kame-comics-sant-cugat",
+      "name": "Kame Kame Comics Sant Cugat",
+      "city": "barcelona",
+      "address": "12, 08172, SANT CUGAT DEL VALLÈS",
+      "lat": 41.4106274,
+      "lng": 2.1527272,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-19",
+      "aliases": {
+        "names": [],
+        "external": [
+          "bandai:30371"
+        ]
+      }
+    },
+    {
       "id": "karontec-games",
       "name": "KARONTEC GAMES",
       "city": "barcelona",
@@ -1195,6 +1217,24 @@
       }
     },
     {
+      "id": "nuncaesdemasiadotcg",
+      "name": "NuncaEsDemasiadoTCG",
+      "city": "barcelona",
+      "address": "Carrer de Sicilia 174, 08013, Barcelona",
+      "lat": 41.396126,
+      "lng": 2.1810559,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-19",
+      "aliases": {
+        "names": [],
+        "external": [
+          "bandai:29027"
+        ]
+      }
+    },
+    {
       "id": "ocio-central",
       "name": "Ocio Central",
       "city": "barcelona",
@@ -1380,6 +1420,7 @@
       "aliases": {
         "names": [],
         "external": [
+          "bandai:31288",
           "ravensburger:66421"
         ]
       }
@@ -1451,6 +1492,24 @@
       }
     },
     {
+      "id": "the-card-guild",
+      "name": "The Card Guild",
+      "city": "barcelona",
+      "address": "Calle Sant Ramon 24, 08922, Santa Coloma de Gramanet",
+      "lat": 41.4496655,
+      "lng": 2.2129688,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-19",
+      "aliases": {
+        "names": [],
+        "external": [
+          "bandai:32220"
+        ]
+      }
+    },
+    {
       "id": "tienda-geekkaos",
       "name": "TIENDA GEEKKAOS",
       "city": "barcelona",
@@ -1506,6 +1565,7 @@
       "aliases": {
         "names": [],
         "external": [
+          "bandai:31219",
           "wizards:22715"
         ]
       }
@@ -1757,6 +1817,24 @@
         "names": [],
         "external": [
           "bandai:6612"
+        ]
+      }
+    },
+    {
+      "id": "el-rincon-del-papel",
+      "name": "El Rincón Del Papel",
+      "city": "bilbao",
+      "address": "Calle Arrandi 22, Barakaldo, Bizkaia, 48901, Spain",
+      "lat": 43.29624641668385,
+      "lng": -2.9859274486572454,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-19",
+      "aliases": {
+        "names": [],
+        "external": [
+          "wizards:18683"
         ]
       }
     },
@@ -4672,10 +4750,12 @@
       "aliases": {
         "names": [
           "JUPITER JUEGOS SEVILLA",
+          "Jupiter sevilla",
           "JÚPITER JUEGOS SEVILLA",
           "JÚPITER SEVILLA"
         ],
         "external": [
+          "bandai:919",
           "playriftbound:019fde73-a4ab-73f9-b1b3-6e052c8a8b8b",
           "pokemon:51072c31-d101-44b0-9836-8d4a949e72b5",
           "pokemon:e3bc81b2-53aa-4acb-baa0-48eb2d216a97",
@@ -5048,8 +5128,27 @@
           "El Rinconcito de Saitama"
         ],
         "external": [
+          "bandai:32459",
           "pokemon:3cc88e74-1999-4208-b5fc-2f74c4443dde",
           "wizards:24341"
+        ]
+      }
+    },
+    {
+      "id": "freaktime",
+      "name": "FREAKTIME",
+      "city": "valencia",
+      "address": "CALLE MAESTRO VALLS 5 BAJO COMERCIAL, 46022, VALENCIA",
+      "lat": 39.463624334153,
+      "lng": -0.34260660409927,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-19",
+      "aliases": {
+        "names": [],
+        "external": [
+          "bandai:24214"
         ]
       }
     },
@@ -5093,6 +5192,24 @@
           "playriftbound:019fb060-8e8e-712e-8471-1c762599e752",
           "pokemon:35ec7dff-b026-4783-a4c4-5e4645b45f79",
           "pokemon:e173b83e-8417-495b-a64e-6e3b901de90b"
+        ]
+      }
+    },
+    {
+      "id": "frikinside",
+      "name": "FRIKINSIDE",
+      "city": "valencia",
+      "address": "Av del Puerto 18, 46023, Valencia",
+      "lat": 39.4676819,
+      "lng": -0.3592667,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-19",
+      "aliases": {
+        "names": [],
+        "external": [
+          "bandai:31806"
         ]
       }
     },
@@ -5277,11 +5394,13 @@
       "added_at": "2026-11-17",
       "aliases": {
         "names": [
+          "JÚPITER JUEGOS VALENCIA",
           "Júpiter Juegos Valencia"
         ],
         "external": [
           "bandai:29569",
           "playriftbound:01a0c36f-9b35-7de2-816e-1ff2d84aebdc",
+          "pokemon:186eba2f-9de9-445b-8302-5f7daddea331",
           "ravensburger:65895",
           "wizards:23543"
         ]
@@ -5382,6 +5501,24 @@
       }
     },
     {
+      "id": "passarella-pop",
+      "name": "Passarella Pop",
+      "city": "valencia",
+      "address": "Senyera 11, 46210, Picanya",
+      "lat": 39.434754306371,
+      "lng": -0.43384071376676,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-19",
+      "aliases": {
+        "names": [],
+        "external": [
+          "bandai:32034"
+        ]
+      }
+    },
+    {
       "id": "planeswalkers-valencia",
       "name": "Planeswalkers Valencia",
       "city": "valencia",
@@ -5397,6 +5534,24 @@
         "external": [
           "playriftbound:01a00288-5062-7269-943a-80fcfddf4bc3",
           "wizards:17303"
+        ]
+      }
+    },
+    {
+      "id": "raftel",
+      "name": "Raftel",
+      "city": "valencia",
+      "address": "Carrer d'Escolano, 3, 46001, Valencia",
+      "lat": 39.4718783,
+      "lng": -0.3785648,
+      "website": null,
+      "notes": null,
+      "origin": "auto",
+      "added_at": "2026-12-19",
+      "aliases": {
+        "names": [],
+        "external": [
+          "bandai:30463"
         ]
       }
     },
