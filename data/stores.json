@@ -2120,9 +2120,12 @@
       "origin": "auto",
       "added_at": "2026-12-01",
       "aliases": {
-        "names": [],
+        "names": [
+          "Asdecromos"
+        ],
         "external": [
-          "pokemon:2209bf55-b884-4300-907a-15825cd3c6df"
+          "pokemon:2209bf55-b884-4300-907a-15825cd3c6df",
+          "wizards:22402"
         ]
       }
     },
@@ -2614,7 +2617,8 @@
         ],
         "external": [
           "bandai:17850",
-          "melee:13383"
+          "melee:13383",
+          "wizards:7224"
         ]
       }
     },
@@ -5666,6 +5670,7 @@
         ],
         "external": [
           "bandai:32091",
+          "playriftbound:01a1ac7a-1e2f-79fc-8d16-0e32b13a7c75",
           "pokemon:c9cd883d-1dc7-4423-92bd-f94fb3e1a9e6",
           "wizards:24210"
         ]
